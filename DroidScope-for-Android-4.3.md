@@ -18,7 +18,7 @@ In our context, we denote it as /home/user/project/android4.3_r2.2/external/.
     * make
 
 5. Prepare the necessary symbol information required by DroidScope
-    * cd -r /home/user/project/android4.3_r2.2/external/DroidScope/
+    * cd /home/user/project/android4.3_r2.2/external/DroidScope/
     * cp -r scripts/* objs/
     * cd objs
     * ./setupdumps.sh
