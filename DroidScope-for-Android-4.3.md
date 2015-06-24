@@ -1,4 +1,4 @@
-DroidScope (DS) is a dynamic analysis platform based on the Android Emulator. This version is for Android 4.3. Please see the [original paper](https://www.usenix.org/conference/usenixsecurity12/droidscope-seamlessly-reconstructing-os-and-dalvik-semantic-views ) for more information on the concept. The instructions bellow shows how to compile and run DroidScope from the scratch. 
+DroidScope (DS) is a dynamic analysis platform based on the Android Emulator. This version is for Android 4.3. Please see the [original paper](https://www.usenix.org/conference/usenixsecurity12/droidscope-seamlessly-reconstructing-os-and-dalvik-semantic-views ) for more information on the concept. The instructions bellow show how to compile and run DroidScope from the scratch. 
 
 
 1. Download android 4.3 AOSP and compile it by following the instructions on the official website: http://source.android.com/source/building.html
